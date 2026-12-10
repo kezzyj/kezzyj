@@ -1,11 +1,10 @@
-## Hi there 👋
+#### Hi there 👋
+### This me practicing markdown
 
-<!--
 **kezzyj/kezzyj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
 - 🔭 _I’m currently working on becoming the best cloud engineer from **Learn to cloud**_
+<!--- 
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...

@@ -4,9 +4,9 @@
 **kezzyj/kezzyj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 - 🔭 _I’m currently learning cloud engineering from **Learn to cloud**_
-_*i am enjoying this because i intend to be the best cloud engineer from Nigeria*_
+_i am enjoying this because i intend to be the best cloud engineer from Nigeria_
 
-[my_portfolio](https://kezzyj.github.io/kezzyj)
+[my_portfolio](https://kezzyj.github.io/portfolio)
 <!--- 
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
